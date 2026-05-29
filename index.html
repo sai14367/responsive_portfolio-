@@ -1,70 +1,241 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
 
-<title>Sai Kumar | Portfolio</title>
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
 
-<meta name="description"
-content="Personal portfolio website of Sai Kumar showcasing skills, projects and contact information.">
+    <meta name="description"
+        content="Portfolio of Venkata Sai Kumar - IT Student, Web Developer and AI Enthusiast">
 
-<meta name="keywords"
-content="Portfolio, Web Developer, HTML5, Accessibility, SEO">
+    <meta name="keywords"
+        content="Portfolio, Web Developer, AI, Python, React, OpenCV">
 
-<meta name="author" content="Sai Kumar">
+    <meta name="author"
+        content="Venkata Sai Kumar">
 
+    <title>Venkata Sai Kumar | Portfolio</title>
+
+    <link rel="stylesheet"
+        href="css/style.css">
 </head>
 
 <body>
 
-<a href="#main-content">Skip to Main Content</a>
+    <!-- Skip Navigation -->
 
-<header role="banner">
-    <h1>Sai Kumar</h1>
+    <a href="#main-content"
+        class="skip-link">
+        Skip to Main Content
+    </a>
 
-    <nav aria-label="Primary Navigation">
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="projects.html">Projects</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-    </nav>
-</header>
+    <!-- Header -->
 
-<main id="main-content">
+    <header>
 
-<section aria-labelledby="hero-heading">
-    <h2 id="hero-heading">Welcome</h2>
+        <div class="container">
 
-    <p>
-        Information Technology Student and Web Developer.
-    </p>
+            <h1 class="logo">
+                Venkata Sai Kumar
+            </h1>
 
-    <img
-        src="images/profile.jpg"
-        alt="Portrait of Sai Kumar">
-</section>
+            <nav aria-label="Primary Navigation">
 
-<section aria-labelledby="skills-heading">
+                <ul class="nav-links">
 
-    <h2 id="skills-heading">Skills</h2>
+                    <li>
+                        <a href="index.html">
+                            Home
+                        </a>
+                    </li>
 
-    <ul>
-        <li>HTML5</li>
-        <li>CSS3</li>
-        <li>JavaScript</li>
-        <li>Python</li>
-    </ul>
+                    <li>
+                        <a href="about.html">
+                            About
+                        </a>
+                    </li>
 
-</section>
+                    <li>
+                        <a href="projects.html">
+                            Projects
+                        </a>
+                    </li>
 
-</main>
+                    <li>
+                        <a href="contact.html">
+                            Contact
+                        </a>
+                    </li>
 
-<footer>
-    <p>&copy; 2026 Sai Kumar</p>
-</footer>
+                </ul>
+
+            </nav>
+
+            <button id="themeToggle"
+                aria-label="Toggle Dark Mode">
+
+                🌙
+
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- Main -->
+
+    <main id="main-content">
+
+        <!-- Hero Section -->
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <h2>
+                    Web Developer &
+                    AI Enthusiast
+                </h2>
+
+                <p>
+                    Information Technology Student passionate
+                    about Web Development, Artificial Intelligence,
+                    Computer Vision and Software Engineering.
+                </p>
+
+                <a href="projects.html"
+                    class="btn">
+
+                    View Projects
+
+                </a>
+
+            </div>
+
+            <div class="hero-image">
+
+                <img src="images/profile.jpg"
+                    alt="Portrait of Venkata Sai Kumar">
+
+            </div>
+
+        </section>
+
+        <!-- Skills -->
+
+        <section class="skills">
+
+            <h2>
+                Technical Skills
+            </h2>
+
+            <div class="skills-grid">
+
+                <article class="skill-card">
+                    HTML5
+                </article>
+
+                <article class="skill-card">
+                    CSS3
+                </article>
+
+                <article class="skill-card">
+                    JavaScript
+                </article>
+
+                <article class="skill-card">
+                    React
+                </article>
+
+                <article class="skill-card">
+                    Python
+                </article>
+
+                <article class="skill-card">
+                    OpenCV
+                </article>
+
+                <article class="skill-card">
+                    Machine Learning
+                </article>
+
+                <article class="skill-card">
+                    Git & GitHub
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Featured Projects -->
+
+        <section class="projects">
+
+            <h2>
+                Featured Projects
+            </h2>
+
+            <div class="projects-grid">
+
+                <article class="project-card">
+
+                    <h3>
+                        AI Voice Assistant
+                    </h3>
+
+                    <p>
+                        Voice controlled assistant using
+                        Python, OpenAI and Speech Recognition.
+                    </p>
+
+                </article>
+
+                <article class="project-card">
+
+                    <h3>
+                        Face Recognition Door Lock
+                    </h3>
+
+                    <p>
+                        Smart security system using
+                        OpenCV and Face Recognition.
+                    </p>
+
+                </article>
+
+                <article class="project-card">
+
+                    <h3>
+                        Weather Application
+                    </h3>
+
+                    <p>
+                        Responsive weather dashboard
+                        using React and OpenWeather API.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            © 2026 Venkata Sai Kumar
+        </p>
+
+    </footer>
+
+    <script src="js/theme.js"></script>
 
 </body>
+
 </html>
